@@ -3,6 +3,7 @@ import {
   LayoutDashboard,
   Users,
   MessageCircle,
+  Send,
   LogOut,
   ChevronRight,
 } from "lucide-react";
@@ -11,6 +12,7 @@ import { useAuth } from "@/contexts/AuthContext";
 const navItems = [
   { to: "/", label: "Dashboard", icon: LayoutDashboard },
   { to: "/leads", label: "Leads", icon: Users },
+  { to: "/disparos", label: "Disparos WhatsApp", icon: Send },
   { to: "/teste-whatsapp", label: "Teste WhatsApp", icon: MessageCircle },
 ];
 
